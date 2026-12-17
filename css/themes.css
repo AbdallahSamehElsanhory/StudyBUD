@@ -1,0 +1,17 @@
+/* Dark theme: charcoal + muted blue-gray (no pure black, no neon). Applies by manual choice or system preference. */
+:root[data-theme="dark"] {
+  --bg: #171B22; --surface: #1F242D; --surface-2: #262C37; --border: #2E3541;
+  --text: #E3E8F0; --text-2: #9AA5B8; --accent: #8FAEDC; --accent-2: #6F88B0; --accent-text: #8FAEDC; --on-accent: #101722;
+  --soft-blue: #222C3B; --soft-lavender: #28263A; --soft-sage: #213029; --soft-sand: #2B2822;
+  --warn-bg: #2B2417; --warn-text: #F0CF8A; --ok: #7FC4A0; --danger: #E08C8C; --danger-bg: #3A2528;
+  --glass: rgba(31, 36, 45, .72); --glass-border: rgba(255, 255, 255, .06); --shadow: 0 1px 2px rgba(0, 0, 0, .25), 0 10px 28px rgba(0, 0, 0, .28);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) {
+    --bg: #171B22; --surface: #1F242D; --surface-2: #262C37; --border: #2E3541;
+    --text: #E3E8F0; --text-2: #9AA5B8; --accent: #8FAEDC; --accent-2: #6F88B0; --accent-text: #8FAEDC; --on-accent: #101722;
+    --soft-blue: #222C3B; --soft-lavender: #28263A; --soft-sage: #213029; --soft-sand: #2B2822;
+    --warn-bg: #2B2417; --warn-text: #F0CF8A; --ok: #7FC4A0; --danger: #E08C8C; --danger-bg: #3A2528;
+    --glass: rgba(31, 36, 45, .72); --glass-border: rgba(255, 255, 255, .06); --shadow: 0 1px 2px rgba(0, 0, 0, .25), 0 10px 28px rgba(0, 0, 0, .28);
+  }
+}

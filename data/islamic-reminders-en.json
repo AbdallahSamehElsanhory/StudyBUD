@@ -1,0 +1,768 @@
+{
+ "meta": {
+  "generatedBy": "tools/build_content.py",
+  "sources": {
+   "quran": "risan/quran-json v3.1.2 (Uthmani text)",
+   "hadith": "AhmedBaset/hadith-json (Bukhari, Muslim)"
+  },
+  "note": "Arabic text extracted from digital editions; English is an original paraphrase of meaning, not an official translation. All items need human review. Scholar quotations (Imams, Ibn Taymiyyah, Ibn al-Qayyim) are intentionally excluded because none could be verified against a primary source in this build."
+ },
+ "items": [
+  {
+   "id": "isl-0006",
+   "text": "Guard the prayers, especially the middle prayer, and stand before Allah with devotion.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Baqarah 2:238"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0007",
+   "text": "Prayer has been prescribed for the believers at fixed times.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah An-Nisa 4:103"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0008",
+   "text": "Establish prayer: prayer restrains from indecency and wrongdoing; and remembering Allah is greater.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-'Ankabut 29:45"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0009",
+   "text": "Allah says: I am Allah, there is no god but Me, so worship Me and establish prayer to remember Me.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Taha 20:14"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0010",
+   "text": "Men whom neither trade nor sale distracts from remembering Allah and establishing prayer.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah An-Nur 24:37"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0011",
+   "text": "Seek help through patience and prayer.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Baqarah 2:45"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0012",
+   "text": "Establish prayer at the two ends of the day and in the early part of the night; good deeds wipe out bad deeds.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Hud 11:114"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0013",
+   "text": "Read in the name of your Lord who created, created the human from a clinging clot. Read, and your Lord is the Most Generous, who taught by the pen, taught the human what they did not know.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-'Alaq 96:1–5"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0014",
+   "text": "Are those who know equal to those who do not know? Only people of understanding take heed.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Az-Zumar 39:9"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0015",
+   "text": "Allah raises in rank those who believe and those who have been given knowledge.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Mujadila 58:11"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0016",
+   "text": "And say: My Lord, increase me in knowledge.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Taha 20:114"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0017",
+   "text": "Among His servants, it is those with knowledge who truly stand in awe of Allah.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Fatir 35:28"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0018",
+   "text": "He gives wisdom to whom He wills; whoever is given wisdom has been given much good.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Baqarah 2:269"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0019",
+   "text": "O believers, be mindful of Allah and be with the truthful.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah At-Tawbah 9:119"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0020",
+   "text": "O believers, be mindful of Allah and speak words that are right and straight.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Ahzab 33:70"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0021",
+   "text": "Woe to those who give short measure: who demand full measure from others but give less when they measure for others.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Mutaffifin 83:1–3"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0022",
+   "text": "Whoever does an atom's weight of good will see it, and whoever does an atom's weight of wrong will see it.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Az-Zalzalah 99:7–8"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0023",
+   "text": "Whoever is mindful of Allah, He makes a way out for them and provides for them from where they do not expect; whoever relies on Allah, He is enough for them.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah At-Talaq 65:2–3"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0024",
+   "text": "Be mindful of Allah, and let every soul look at what it has sent ahead for tomorrow.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Hashr 59:18"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0025",
+   "text": "The most honoured among you in Allah's sight is the most mindful of Him.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Hujurat 49:13"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0026",
+   "text": "Your Lord has decreed that you worship none but Him, and that you are good to your parents; if one or both reach old age with you, do not say 'uff' to them nor scold them, but speak to them kindly.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Isra 17:23"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0027",
+   "text": "Lower to them the wing of humility out of mercy, and say: My Lord, have mercy on them as they raised me when I was small.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Isra 17:24"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0028",
+   "text": "We have enjoined the human to treat their parents well; the mother bore them in weakness upon weakness; be grateful to Me and to your parents.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Luqman 31:14"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0029",
+   "text": "By time: humankind is in loss, except those who believe, do good deeds, and urge one another to truth and to patience.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-'Asr 103:1–3"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0030",
+   "text": "When you finish one task, strive on to the next, and turn to your Lord with longing.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Ash-Sharh 94:7–8"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0031",
+   "text": "A human has nothing except what they strive for, and their striving will be seen.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah An-Najm 53:39–40"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0032",
+   "text": "Say: Work; Allah will see your work, and so will His Messenger and the believers.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah At-Tawbah 9:105"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0033",
+   "text": "Allah does not burden a soul beyond its capacity.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Baqarah 2:286"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0034",
+   "text": "O believers, seek help through patience and prayer; Allah is with the patient.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Baqarah 2:153"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0035",
+   "text": "We will surely test you with some fear, hunger and loss of wealth, lives and fruits; give good news to the patient.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Baqarah 2:155"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0036",
+   "text": "The patient will be given their reward without measure.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Az-Zumar 39:10"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0037",
+   "text": "Indeed, with hardship comes ease. Indeed, with hardship comes ease.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Ash-Sharh 94:5–6"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0038",
+   "text": "Do not lose heart and do not grieve; you will prevail if you are believers.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Ali 'Imran 3:139"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0039",
+   "text": "Be patient; Allah does not let the reward of those who do good be lost.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Hud 11:115"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0040",
+   "text": "Do not despair of Allah's relief; only disbelieving people despair of it.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Yusuf 12:87"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0041",
+   "text": "Do not lose hope in Allah's mercy; Allah forgives all sins.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Az-Zumar 39:53"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0042",
+   "text": "O believers, be patient, be steadfast, stand ready, and be mindful of Allah so that you may succeed.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Ali 'Imran 3:200"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0043",
+   "text": "They were commanded only to worship Allah, sincere to Him in devotion.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Bayyinah 98:5"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0044",
+   "text": "Say: my prayer, my rites, my living and my dying are for Allah, Lord of all worlds.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-An'am 6:162"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0045",
+   "text": "Once you have decided on a course, put your trust in Allah; Allah loves those who trust in Him.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Ali 'Imran 3:159"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0046",
+   "text": "Allah is enough for us, and He is the best Disposer of affairs.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Ali 'Imran 3:173"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0047",
+   "text": "Good and bad are not equal. Repel evil with what is better, and the one you had enmity with may become a close friend.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Fussilat 41:34"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0048",
+   "text": "Tell My servants to say what is best.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Isra 17:53"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0049",
+   "text": "If a wrongdoer brings you news, verify it, lest you harm people out of ignorance and regret it.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Hujurat 49:6"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0050",
+   "text": "And recite the Quran slowly and with measured recitation.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Muzzammil 73:4"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0051",
+   "text": "If you are grateful, I will surely give you more.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Ibrahim 14:7"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0052",
+   "text": "Surely, in the remembrance of Allah hearts find rest.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Ar-Ra'd 13:28"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0053",
+   "text": "This Quran guides to what is most upright.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Isra 17:9"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0054",
+   "text": "Prayer in congregation is better than prayer alone by twenty-seven degrees.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Call to Prayers (Adhaan), no. 630 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0055",
+   "text": "Whoever goes to the mosque in the morning or the evening, Allah prepares for them a place in Paradise each time they go.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Mosques and Places of Prayer, no. 1419 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0056",
+   "text": "The best prayer of a person is in their home, except the obligatory prayer.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Call to Prayers (Adhaan), no. 713 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0057",
+   "text": "Asked which deed is most beloved to Allah, the Prophet said: prayer at its proper time; then kindness to parents; then striving in Allah's cause.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Times of the Prayers, no. 517 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0058",
+   "text": "If a river ran by your door and you bathed in it five times a day, would any dirt remain? Likewise the five prayers: Allah erases sins through them.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Times of the Prayers, no. 518 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0059",
+   "text": "If people knew the reward in the call to prayer and the first row, they would compete for it; and in the Isha and Fajr prayers, they would come even crawling.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Call to Prayers (Adhaan), no. 601 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0060",
+   "text": "Whoever prays the two cool-time prayers (Fajr and Asr) will enter Paradise.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Times of the Prayers, no. 561 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0061",
+   "text": "Missing the Asr prayer is like losing one's family and wealth.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Times of the Prayers, no. 540 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0062",
+   "text": "Whoever prays Fajr is under Allah's protection.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Mosques and Places of Prayer, no. 1388 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0063",
+   "text": "Whoever prays Isha in congregation is as if they stood in prayer for half the night.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Mosques and Places of Prayer, no. 1386 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0064",
+   "text": "Whoever takes a path seeking knowledge, Allah makes easy for them a path to Paradise.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book Pertaining to the Remembrance of Allah, Supplication, Repentance and Seeking Forgiveness, no. 6687 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0065",
+   "text": "If Allah wants good for someone, He gives them understanding of the religion.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Knowledge, no. 71 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0066",
+   "text": "When a person dies their deeds end except three: ongoing charity, knowledge that benefits others, or a righteous child who prays for them.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Wills, no. 4094 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0067",
+   "text": "Whoever cheats us is not one of us.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Faith, no. 189 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0068",
+   "text": "Stick to truthfulness: truthfulness leads to righteousness, and righteousness leads to Paradise; a person keeps telling the truth until recorded as truthful. Beware of lying, which leads to wrongdoing.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship, no. 6476 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0069",
+   "text": "The signs of a hypocrite are three: when he speaks he lies, when he promises he breaks it, and when entrusted he betrays.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Belief, no. 33 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0070",
+   "text": "Each of you is a shepherd, and each of you is responsible for those under your care.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Friday Prayer, no. 872 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0071",
+   "text": "A man asked who deserves the best companionship from him. The Prophet said: your mother; then your mother; then your mother; then your father.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship, no. 6341 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0072",
+   "text": "Two blessings many people lose out on: health and free time.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "To make the Heart Tender (Ar-Riqaq), no. 6173 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0073",
+   "text": "The strong believer is better and more beloved to Allah than the weak one, and there is good in both. Strive for what benefits you, seek Allah's help, and do not give up.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Destiny, no. 6609 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0074",
+   "text": "The deeds most beloved to Allah are the most consistent, even if small.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Prayer - Travellers, no. 1722 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0075",
+   "text": "No fatigue, illness, worry, sadness, harm or distress reaches a believer, even a thorn's prick, except that Allah expiates some of their sins through it.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Patients, no. 5428 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0076",
+   "text": "Whoever tries to be patient, Allah will help them be patient; no one is given a gift better and wider than patience.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Obligatory Charity Tax (Zakat), no. 1419 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0077",
+   "text": "How remarkable is the believer's situation: all of it is good. If good comes, they are grateful, and that is good for them; if hardship comes, they are patient, and that is good for them.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Zuhd and Softening of Hearts, no. 7314 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0078",
+   "text": "Deeds are judged by intentions, and each person gets what they intended.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Revelation, no. 1 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0079",
+   "text": "Allah does not look at your appearance or wealth, but at your hearts and your deeds.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship, no. 6382 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0080",
+   "text": "The strong person is not the one who overpowers others, but the one who controls themselves in anger.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Good Manners and Form (Al-Adab), no. 5882 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0081",
+   "text": "Whoever believes in Allah and the Last Day should speak good or stay silent.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Good Manners and Form (Al-Adab), no. 5790 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0082",
+   "text": "Among the dearest to me are those with the best character.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Companions of the Prophet, no. 3597 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0083",
+   "text": "A Muslim is one from whose tongue and hand others are safe.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Belief, no. 10 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0084",
+   "text": "A man asked for advice; the Prophet said: do not get angry (and repeated it).",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Good Manners and Form (Al-Adab), no. 5884 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0085",
+   "text": "The best among you are those who learn the Quran and teach it.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Virtues of the Qur'an, no. 4820 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0086",
+   "text": "One skilled in the Quran is with the noble angels; and one who recites hesitantly and finds it hard has a double reward.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Prayer - Travellers, no. 1754 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0087",
+   "text": "Read the Quran, for on the Day of Resurrection it will come as an intercessor for its companions.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Prayer - Travellers, no. 1766 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0088",
+   "text": "Abu Hurairah: my close friend (the Prophet) advised me three things: fasting three days every month, two rak'ahs of Duha, and praying Witr before sleeping.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Fasting, no. 1910 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0089",
+   "text": "Asked about fasting on Monday, the Prophet said: that is the day I was born and the day revelation began.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book of Fasting, no. 2631 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  }
+ ]
+}

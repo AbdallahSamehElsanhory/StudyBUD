@@ -1,0 +1,1 @@
+{ "name": "studybud-tests", "private": true, "type": "module", "scripts": { "test": "node t_basic.mjs && node t_content.mjs && node t_sched.mjs && node t_study.mjs && node t_i18n.mjs" }, "devDependencies": { "fake-indexeddb": "^6.0.0" } }

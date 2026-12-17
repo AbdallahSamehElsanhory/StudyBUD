@@ -1,0 +1,13 @@
+/* Design tokens. Light is the primary theme: soft, calm, low-saturation. No religious motifs anywhere. */
+:root {
+  --bg: #F4F6FA; --surface: #FFFFFF; --surface-2: #EDF1F7; --border: #E5E9F0;
+  --text: #263247; --text-2: #5F6B80;
+  --accent: #7395C6; --accent-2: #9AABD0; --accent-text: #3F649B; --on-accent: #14213A;
+  --soft-blue: #E5EDF8; --soft-lavender: #EEEAF8; --soft-sage: #E8F0EA; --soft-sand: #F3EEE6;
+  --warn-bg: #FBF1DC; --warn-text: #8A5A00; --ok: #4D8A6B; --danger: #B04A4A; --danger-bg: #F8E6E6;
+  --glass: rgba(255, 255, 255, .72); --glass-border: rgba(255, 255, 255, .85); --shadow: 0 1px 2px rgba(38, 50, 71, .05), 0 8px 24px rgba(38, 50, 71, .07);
+  --r-lg: 22px; --r-md: 14px; --r-sm: 10px; --gap: 16px;
+  --font-en: "National Park", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-ar: "Amiri", "Noto Naskh Arabic", "Segoe UI", serif;
+  --rail-w: 92px;
+}

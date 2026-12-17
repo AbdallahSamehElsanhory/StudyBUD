@@ -1,0 +1,1014 @@
+{
+ "items": [
+  {
+   "id": "mot-0001",
+   "tone": "encourage",
+   "text": "Hey champ, your dream is still waiting. Get up and keep going!"
+  },
+  {
+   "id": "mot-0002",
+   "tone": "patience",
+   "text": "The chick that stays patient with its egg gets out in the end."
+  },
+  {
+   "id": "mot-0003",
+   "tone": "small",
+   "text": "You don't have to finish everything today. Just don't stop."
+  },
+  {
+   "id": "mot-0004",
+   "tone": "tawakkul",
+   "text": "Just open the book, and leave the rest to Allah and your effort."
+  },
+  {
+   "id": "mot-0005",
+   "tone": "small",
+   "text": "One small step today beats a thousand plans for tomorrow."
+  },
+  {
+   "id": "mot-0006",
+   "tone": "study",
+   "text": "What you study now is what will matter to you later."
+  },
+  {
+   "id": "mot-0007",
+   "tone": "encourage",
+   "text": "Take a breath, drink some water, and get back to it. You can handle this."
+  },
+  {
+   "id": "mot-0008",
+   "tone": "discipline",
+   "text": "You won't be at your peak every day, but try every day."
+  },
+  {
+   "id": "mot-0009",
+   "tone": "patience",
+   "text": "A good result loves those who are patient with it."
+  },
+  {
+   "id": "mot-0010",
+   "tone": "patience",
+   "text": "A chick doesn't break its shell overnight. Be patient with yourself."
+  },
+  {
+   "id": "mot-0011",
+   "tone": "hope",
+   "text": "There's still hope, there's still time, and you can still make a difference."
+  },
+  {
+   "id": "mot-0012",
+   "tone": "procrastination",
+   "text": "Don't wait for the mood to arrive. Start, and it will follow."
+  },
+  {
+   "id": "mot-0013",
+   "tone": "tawakkul",
+   "text": "As long as Allah has written effort for you, strive and rely on Him."
+  },
+  {
+   "id": "mot-0014",
+   "tone": "patience",
+   "text": "Patience isn't standing still. It's carrying on despite the tiredness."
+  },
+  {
+   "id": "mot-0015",
+   "tone": "hope",
+   "text": "Not seeing results yet? That doesn't mean your effort was wasted."
+  },
+  {
+   "id": "mot-0016",
+   "tone": "encourage",
+   "text": "Every attempt teaches you something, even when the result isn't what you wanted."
+  },
+  {
+   "id": "mot-0017",
+   "tone": "tawakkul",
+   "text": "Ask Allah for help, take the means, and leave the outcome to Him."
+  },
+  {
+   "id": "mot-0018",
+   "tone": "hope",
+   "text": "Hope isn't that the road is easy. It's that you can keep going."
+  },
+  {
+   "id": "mot-0019",
+   "tone": "study",
+   "text": "One extra lecture could change your future."
+  },
+  {
+   "id": "mot-0020",
+   "tone": "study",
+   "text": "Put the phone away for a bit. Your future deserves your focus."
+  },
+  {
+   "id": "mot-0021",
+   "tone": "discipline",
+   "text": "You're not asked to be a genius, just to keep going."
+  },
+  {
+   "id": "mot-0022",
+   "tone": "study",
+   "text": "Study for yourself, for the version of you that you want to become."
+  },
+  {
+   "id": "mot-0023",
+   "tone": "hope",
+   "text": "Today is a fresh chance to fix what came before."
+  },
+  {
+   "id": "mot-0024",
+   "tone": "procrastination",
+   "text": "Stop negotiating with yourself. Just do the first 10 minutes."
+  },
+  {
+   "id": "mot-0025",
+   "tone": "procrastination",
+   "text": "The first 10 minutes are the hardest. After that it runs by itself."
+  },
+  {
+   "id": "mot-0026",
+   "tone": "small",
+   "text": "What did you do today? Even something small counts."
+  },
+  {
+   "id": "mot-0027",
+   "tone": "discipline",
+   "text": "Nobody starts strong on day one, but those who continue are the ones who arrive."
+  },
+  {
+   "id": "mot-0028",
+   "tone": "encourage",
+   "text": "The tiredness is temporary; the achievement after it stays."
+  },
+  {
+   "id": "mot-0029",
+   "tone": "confidence",
+   "text": "Don't compare yourself to anyone. Compare yourself to who you were yesterday."
+  },
+  {
+   "id": "mot-0030",
+   "tone": "confidence",
+   "text": "You're more capable than you think. Just start."
+  },
+  {
+   "id": "mot-0031",
+   "tone": "study",
+   "text": "Studying is like the gym: results don't show on day one, but they do show."
+  },
+  {
+   "id": "mot-0032",
+   "tone": "humor",
+   "text": "A cup of tea, a quiet spot and an hour of focus, and half your day is done."
+  },
+  {
+   "id": "mot-0033",
+   "tone": "humor",
+   "text": "The couch is comfy, but nobody reached their dream while sitting on it."
+  },
+  {
+   "id": "mot-0034",
+   "tone": "study",
+   "text": "The phone isn't going anywhere, but time might."
+  },
+  {
+   "id": "mot-0035",
+   "tone": "procrastination",
+   "text": "Wash your face and start. Motivation comes with movement."
+  },
+  {
+   "id": "mot-0036",
+   "tone": "discipline",
+   "text": "Tidy your desk for two minutes and your mind will tidy up with it."
+  },
+  {
+   "id": "mot-0037",
+   "tone": "discipline",
+   "text": "Someone who studies a little every day beats someone who studies a lot in one day."
+  },
+  {
+   "id": "mot-0038",
+   "tone": "tawakkul",
+   "text": "Allah doesn't let anyone's effort go to waste. Keep going."
+  },
+  {
+   "id": "mot-0039",
+   "tone": "gratitude",
+   "text": "Be grateful you have the chance to learn. It's a big blessing."
+  },
+  {
+   "id": "mot-0040",
+   "tone": "tawakkul",
+   "text": "O Allah, make it easy; the effort is on me."
+  },
+  {
+   "id": "mot-0041",
+   "tone": "tawakkul",
+   "text": "Bismillah, and we begin."
+  },
+  {
+   "id": "mot-0042",
+   "tone": "small",
+   "text": "Those who started with small steps arrived, so don't underestimate yours."
+  },
+  {
+   "id": "mot-0043",
+   "tone": "discipline",
+   "text": "You don't have to be perfect. You have to be consistent."
+  },
+  {
+   "id": "mot-0044",
+   "tone": "encourage",
+   "text": "The smart one isn't who never fails, but who gets up and continues."
+  },
+  {
+   "id": "mot-0045",
+   "tone": "small",
+   "text": "Tired today? Study just one hour and rest. That's enough."
+  },
+  {
+   "id": "mot-0046",
+   "tone": "study",
+   "text": "Split the syllabus into small pieces; a mountain is eaten one bite at a time."
+  },
+  {
+   "id": "mot-0047",
+   "tone": "discipline",
+   "text": "Write today's goal in one line, then do it."
+  },
+  {
+   "id": "mot-0048",
+   "tone": "study",
+   "text": "Pen and paper aren't old-fashioned; they're study weapons."
+  },
+  {
+   "id": "mot-0049",
+   "tone": "study",
+   "text": "Understand first, then memorize. Understanding is faster and lasts longer."
+  },
+  {
+   "id": "mot-0050",
+   "tone": "encourage",
+   "text": "The effort you put in now will give you rest later."
+  },
+  {
+   "id": "mot-0051",
+   "tone": "study",
+   "text": "One minute of focus is worth more than an hour of distraction."
+  },
+  {
+   "id": "mot-0052",
+   "tone": "patience",
+   "text": "Don't rush the result, work on the causes."
+  },
+  {
+   "id": "mot-0053",
+   "tone": "small",
+   "text": "Every page you finish is a step inside your dream."
+  },
+  {
+   "id": "mot-0054",
+   "tone": "encourage",
+   "text": "You may stumble, but you're only defeated if you decide to quit."
+  },
+  {
+   "id": "mot-0055",
+   "tone": "study",
+   "text": "Take a short break; the mind works better when rested."
+  },
+  {
+   "id": "mot-0056",
+   "tone": "confidence",
+   "text": "Your self-confidence is built each time you keep your word to yourself."
+  },
+  {
+   "id": "mot-0057",
+   "tone": "hope",
+   "text": "Whoever learns today is happy tomorrow."
+  },
+  {
+   "id": "mot-0058",
+   "tone": "encourage",
+   "text": "Don't say \"I can't.\" Say \"I can't yet.\""
+  },
+  {
+   "id": "mot-0059",
+   "tone": "encourage",
+   "text": "What's hard today will be easy tomorrow if you keep at it."
+  },
+  {
+   "id": "mot-0060",
+   "tone": "humor",
+   "text": "Failure isn't the end; it's a trial version of success."
+  },
+  {
+   "id": "mot-0061",
+   "tone": "study",
+   "text": "Study now and enjoy your outing later with a clear mind."
+  },
+  {
+   "id": "mot-0062",
+   "tone": "encourage",
+   "text": "You're not alone in this tiredness; all of us go through it."
+  },
+  {
+   "id": "mot-0063",
+   "tone": "tawakkul",
+   "text": "Work hard and leave the rest to the One who arranges all affairs."
+  },
+  {
+   "id": "mot-0064",
+   "tone": "encourage",
+   "text": "Those who try don't lose; they either win or learn."
+  },
+  {
+   "id": "mot-0065",
+   "tone": "small",
+   "text": "You don't need to see the whole road, just the first step."
+  },
+  {
+   "id": "mot-0066",
+   "tone": "discipline",
+   "text": "Work quietly and let your results make the noise."
+  },
+  {
+   "id": "mot-0067",
+   "tone": "discipline",
+   "text": "Discipline beats talent when talent gets lazy."
+  },
+  {
+   "id": "mot-0068",
+   "tone": "study",
+   "text": "One good study day can lift the mood of a whole week."
+  },
+  {
+   "id": "mot-0069",
+   "tone": "patience",
+   "text": "Don't forget you're building something big, and building takes time."
+  },
+  {
+   "id": "mot-0070",
+   "tone": "encourage",
+   "text": "Remember why you started, and keep going for that reason."
+  },
+  {
+   "id": "mot-0071",
+   "tone": "humor",
+   "text": "Even the tortoise got there. Stay steady."
+  },
+  {
+   "id": "mot-0072",
+   "tone": "discipline",
+   "text": "Slowly but constantly is every successful person's secret."
+  },
+  {
+   "id": "mot-0073",
+   "tone": "hope",
+   "text": "No time is wasted as long as you start again."
+  },
+  {
+   "id": "mot-0074",
+   "tone": "encourage",
+   "text": "Don't let one bad day judge your whole week."
+  },
+  {
+   "id": "mot-0075",
+   "tone": "confidence",
+   "text": "You're better than yesterday, and that's enough for today."
+  },
+  {
+   "id": "mot-0076",
+   "tone": "discipline",
+   "text": "Success isn't luck; it's small repetition every day."
+  },
+  {
+   "id": "mot-0077",
+   "tone": "tawakkul",
+   "text": "Go pray and come back to study; you'll find blessing in your time."
+  },
+  {
+   "id": "mot-0078",
+   "tone": "tawakkul",
+   "text": "Blessing in time comes with commitment."
+  },
+  {
+   "id": "mot-0079",
+   "tone": "procrastination",
+   "text": "Whatever you postpone gets heavier tomorrow."
+  },
+  {
+   "id": "mot-0080",
+   "tone": "procrastination",
+   "text": "Do the hard thing first and the rest will look easy."
+  },
+  {
+   "id": "mot-0081",
+   "tone": "procrastination",
+   "text": "Just five minutes, then see if you still want to stop."
+  },
+  {
+   "id": "mot-0082",
+   "tone": "procrastination",
+   "text": "What you've put off until tomorrow, today is the best time to begin."
+  },
+  {
+   "id": "mot-0083",
+   "tone": "procrastination",
+   "text": "Don't wait for perfect conditions; create yours."
+  },
+  {
+   "id": "mot-0084",
+   "tone": "hope",
+   "text": "Picture yourself a year from now if you keep going. It's worth it."
+  },
+  {
+   "id": "mot-0085",
+   "tone": "confidence",
+   "text": "I believe you'll get through this, and you should too."
+  },
+  {
+   "id": "mot-0086",
+   "tone": "encourage",
+   "text": "Not every effort is seen, but every effort counts."
+  },
+  {
+   "id": "mot-0087",
+   "tone": "tawakkul",
+   "text": "A little patience, a bit of effort, and plenty of success from Allah."
+  },
+  {
+   "id": "mot-0088",
+   "tone": "tawakkul",
+   "text": "Allah doesn't burden a soul beyond its capacity. You will manage."
+  },
+  {
+   "id": "mot-0089",
+   "tone": "confidence",
+   "text": "The world won't end over an exam, but you'll be proud of yourself if you gave it your best."
+  },
+  {
+   "id": "mot-0090",
+   "tone": "gratitude",
+   "text": "Thank yourself for every hour you studied today."
+  },
+  {
+   "id": "mot-0091",
+   "tone": "study",
+   "text": "Review what you've studied; repetition is the secret of memory."
+  },
+  {
+   "id": "mot-0092",
+   "tone": "study",
+   "text": "Enough sleep = better focus = faster studying."
+  },
+  {
+   "id": "mot-0093",
+   "tone": "study",
+   "text": "Water, sleep and proper food are part of studying too."
+  },
+  {
+   "id": "mot-0094",
+   "tone": "confidence",
+   "text": "Tell yourself: I'm improving every day."
+  },
+  {
+   "id": "mot-0095",
+   "tone": "encourage",
+   "text": "The one thing you won't regret is having tried."
+  },
+  {
+   "id": "mot-0096",
+   "tone": "small",
+   "text": "Set a small goal for the next hour, and win it."
+  },
+  {
+   "id": "mot-0097",
+   "tone": "small",
+   "text": "Each time you finish a task, enjoy it a little."
+  },
+  {
+   "id": "mot-0098",
+   "tone": "encourage",
+   "text": "When life gets heavy, split the tasks and take them one by one."
+  },
+  {
+   "id": "mot-0099",
+   "tone": "study",
+   "text": "Calm before studying makes a difference: take a deep breath."
+  },
+  {
+   "id": "mot-0100",
+   "tone": "discipline",
+   "text": "Your mind is stronger than your laziness. Try it."
+  },
+  {
+   "id": "mot-0101",
+   "tone": "small",
+   "text": "Every meter you walk gets you closer than two you only walk in your head."
+  },
+  {
+   "id": "mot-0102",
+   "tone": "confidence",
+   "text": "When you speak kindly to yourself, your work gets better."
+  },
+  {
+   "id": "mot-0103",
+   "tone": "study",
+   "text": "It's not shameful to ask. What's shameful is staying confused."
+  },
+  {
+   "id": "mot-0104",
+   "tone": "study",
+   "text": "Ask, learn, improve. Repeat."
+  },
+  {
+   "id": "mot-0105",
+   "tone": "encourage",
+   "text": "One who learns from a mistake wins twice."
+  },
+  {
+   "id": "mot-0106",
+   "tone": "small",
+   "text": "A small achievement today builds big confidence tomorrow."
+  },
+  {
+   "id": "mot-0107",
+   "tone": "tawakkul",
+   "text": "Allah is the One who makes things easy, and you just have to begin."
+  },
+  {
+   "id": "mot-0108",
+   "tone": "hope",
+   "text": "In the middle of the strain, remember that after hardship comes ease."
+  },
+  {
+   "id": "mot-0109",
+   "tone": "gratitude",
+   "text": "Praise be to Allah for every step, even the small ones."
+  },
+  {
+   "id": "mot-0110",
+   "tone": "humor",
+   "text": "Smile, it lightens the pressure more than you imagine."
+  },
+  {
+   "id": "mot-0111",
+   "tone": "humor",
+   "text": "A glass of water and keep going; things aren't that bad."
+  },
+  {
+   "id": "mot-0112",
+   "tone": "hope",
+   "text": "This exam is just a station, not the end of the line."
+  },
+  {
+   "id": "mot-0113",
+   "tone": "encourage",
+   "text": "Forgive yourself for the past and focus on what's next."
+  },
+  {
+   "id": "mot-0114",
+   "tone": "discipline",
+   "text": "Time you waste is gone; time you invest pays off."
+  },
+  {
+   "id": "mot-0115",
+   "tone": "discipline",
+   "text": "Organize your day on paper and your mind will thank you."
+  },
+  {
+   "id": "mot-0116",
+   "tone": "discipline",
+   "text": "Fix regular study times; habits build themselves."
+  },
+  {
+   "id": "mot-0117",
+   "tone": "discipline",
+   "text": "A good habit starts with small, steady repetition."
+  },
+  {
+   "id": "mot-0118",
+   "tone": "study",
+   "text": "Look at who studies beside you; environment matters."
+  },
+  {
+   "id": "mot-0119",
+   "tone": "procrastination",
+   "text": "Start with the subject you fear; fear shrinks when you get close."
+  },
+  {
+   "id": "mot-0120",
+   "tone": "small",
+   "text": "Don't look at what's left; look at what's done."
+  },
+  {
+   "id": "mot-0121",
+   "tone": "patience",
+   "text": "Nobody gets anywhere without hard days."
+  },
+  {
+   "id": "mot-0122",
+   "tone": "study",
+   "text": "Every day you study is an investment in yourself."
+  },
+  {
+   "id": "mot-0123",
+   "tone": "confidence",
+   "text": "You're doing something important, so respect your effort."
+  },
+  {
+   "id": "mot-0124",
+   "tone": "study",
+   "text": "Knowledge is light, and who wants to live in the dark?"
+  },
+  {
+   "id": "mot-0125",
+   "tone": "study",
+   "text": "University is a chance that won't repeat; make use of it."
+  },
+  {
+   "id": "mot-0126",
+   "tone": "study",
+   "text": "What you learn today will protect you tomorrow."
+  },
+  {
+   "id": "mot-0127",
+   "tone": "discipline",
+   "text": "There's no shortcut to success, but there is a clear road."
+  },
+  {
+   "id": "mot-0128",
+   "tone": "patience",
+   "text": "Patience isn't weakness; it's quiet strength."
+  },
+  {
+   "id": "mot-0129",
+   "tone": "patience",
+   "text": "Calm down, and take it step by step."
+  },
+  {
+   "id": "mot-0130",
+   "tone": "confidence",
+   "text": "Don't try to be first; try to be better than yourself."
+  },
+  {
+   "id": "mot-0131",
+   "tone": "hope",
+   "text": "There are people waiting to see you succeed, and you're the first of them."
+  },
+  {
+   "id": "mot-0132",
+   "tone": "encourage",
+   "text": "If you fall, get up. If you fall again, get up again."
+  },
+  {
+   "id": "mot-0133",
+   "tone": "tawakkul",
+   "text": "Keep your intention for Allah; success comes from Him."
+  },
+  {
+   "id": "mot-0134",
+   "tone": "tawakkul",
+   "text": "A sincere intention makes your work more blessed."
+  },
+  {
+   "id": "mot-0135",
+   "tone": "tawakkul",
+   "text": "Ask Allah for success, then pull yourself together."
+  },
+  {
+   "id": "mot-0136",
+   "tone": "humor",
+   "text": "The best thing about studying is that it ends, and joy follows."
+  },
+  {
+   "id": "mot-0137",
+   "tone": "procrastination",
+   "text": "Laziness isn't as relaxing as it looks; it leaves pressure behind."
+  },
+  {
+   "id": "mot-0138",
+   "tone": "study",
+   "text": "What you do with love turns out better."
+  },
+  {
+   "id": "mot-0139",
+   "tone": "study",
+   "text": "Look for the meaning in what you study; it becomes more enjoyable."
+  },
+  {
+   "id": "mot-0140",
+   "tone": "small",
+   "text": "Learn to celebrate progress, not perfection."
+  },
+  {
+   "id": "mot-0141",
+   "tone": "discipline",
+   "text": "Dreams aren't achieved by wishing but by striving."
+  },
+  {
+   "id": "mot-0142",
+   "tone": "patience",
+   "text": "Easy there, champ; the journey is just beginning."
+  },
+  {
+   "id": "mot-0143",
+   "tone": "patience",
+   "text": "Be as patient with yourself as you are with others."
+  },
+  {
+   "id": "mot-0144",
+   "tone": "small",
+   "text": "After each focus session, smile: you beat distraction."
+  },
+  {
+   "id": "mot-0145",
+   "tone": "study",
+   "text": "One hour without distraction makes a big difference."
+  },
+  {
+   "id": "mot-0146",
+   "tone": "encourage",
+   "text": "Those who never start never fail, but they never learn."
+  },
+  {
+   "id": "mot-0147",
+   "tone": "encourage",
+   "text": "Don't fear mistakes; they're part of the road."
+  },
+  {
+   "id": "mot-0148",
+   "tone": "discipline",
+   "text": "A small schedule today beats a big promise for tomorrow."
+  },
+  {
+   "id": "mot-0149",
+   "tone": "discipline",
+   "text": "The difference between dreamers and achievers is one day they started."
+  },
+  {
+   "id": "mot-0150",
+   "tone": "study",
+   "text": "Anything hard is easier when split up."
+  },
+  {
+   "id": "mot-0151",
+   "tone": "patience",
+   "text": "Keep going calmly; you don't have to run."
+  },
+  {
+   "id": "mot-0152",
+   "tone": "study",
+   "text": "Focus on achievement, not exhaustion."
+  },
+  {
+   "id": "mot-0153",
+   "tone": "hope",
+   "text": "Even if the road is long, every step brings you closer."
+  },
+  {
+   "id": "mot-0154",
+   "tone": "tawakkul",
+   "text": "A prayer before studying opens heart and mind."
+  },
+  {
+   "id": "mot-0155",
+   "tone": "tawakkul",
+   "text": "Rest assured, what is meant for you will come, God willing."
+  },
+  {
+   "id": "mot-0156",
+   "tone": "tawakkul",
+   "text": "Today's effort is a trust, so invest it well."
+  },
+  {
+   "id": "mot-0157",
+   "tone": "small",
+   "text": "Every day doesn't need to be perfect; useful is enough."
+  },
+  {
+   "id": "mot-0158",
+   "tone": "patience",
+   "text": "Focus on what you can control and let the rest go."
+  },
+  {
+   "id": "mot-0159",
+   "tone": "discipline",
+   "text": "Your mind doesn't need pressure; it needs regularity."
+  },
+  {
+   "id": "mot-0160",
+   "tone": "confidence",
+   "text": "I'm proud of you, even though you're still on the way."
+  },
+  {
+   "id": "mot-0161",
+   "tone": "encourage",
+   "text": "The step you fear is often easier than you imagine."
+  },
+  {
+   "id": "mot-0162",
+   "tone": "humor",
+   "text": "Laugh a little on your break; studying isn't war."
+  },
+  {
+   "id": "mot-0163",
+   "tone": "study",
+   "text": "Don't neglect the small details; they make the difference."
+  },
+  {
+   "id": "mot-0164",
+   "tone": "discipline",
+   "text": "Organizing your time is the first step of the ladder to success."
+  },
+  {
+   "id": "mot-0165",
+   "tone": "hope",
+   "text": "Tomorrow will be better if you worked today."
+  },
+  {
+   "id": "mot-0166",
+   "tone": "procrastination",
+   "text": "You can start slow, but start."
+  },
+  {
+   "id": "mot-0167",
+   "tone": "study",
+   "text": "One revision sheet today saves an all-nighter later."
+  },
+  {
+   "id": "mot-0168",
+   "tone": "humor",
+   "text": "Read aloud if boredom is winning."
+  },
+  {
+   "id": "mot-0169",
+   "tone": "encourage",
+   "text": "Work break: stretch your body and breathe."
+  },
+  {
+   "id": "mot-0170",
+   "tone": "discipline",
+   "text": "Whoever orders their priorities wins their time."
+  },
+  {
+   "id": "mot-0171",
+   "tone": "discipline",
+   "text": "Each time you say no to distraction, you say yes to your dream."
+  },
+  {
+   "id": "mot-0172",
+   "tone": "encourage",
+   "text": "What matters is that you're still trying."
+  },
+  {
+   "id": "mot-0173",
+   "tone": "hope",
+   "text": "Remember, all the greats were beginners once."
+  },
+  {
+   "id": "mot-0174",
+   "tone": "study",
+   "text": "Love learning, and success will come by itself."
+  },
+  {
+   "id": "mot-0175",
+   "tone": "tawakkul",
+   "text": "Do your best, and rely on Allah with all your heart."
+  },
+  {
+   "id": "mot-0176",
+   "tone": "tawakkul",
+   "text": "Your work today is a prayer in action."
+  },
+  {
+   "id": "mot-0177",
+   "tone": "hope",
+   "text": "Don't be late for your dreams."
+  },
+  {
+   "id": "mot-0178",
+   "tone": "small",
+   "text": "Leave a good mark each day, even if it's one line of study."
+  },
+  {
+   "id": "mot-0179",
+   "tone": "discipline",
+   "text": "Regularity beats temporary enthusiasm."
+  },
+  {
+   "id": "mot-0180",
+   "tone": "hope",
+   "text": "There's light at the end of the tunnel, keep going."
+  },
+  {
+   "id": "mot-0181",
+   "tone": "confidence",
+   "text": "Each focused hour tells yourself: I matter."
+  },
+  {
+   "id": "mot-0182",
+   "tone": "discipline",
+   "text": "Respect your time and people will too."
+  },
+  {
+   "id": "mot-0183",
+   "tone": "small",
+   "text": "Your small achievement deserves a celebration."
+  },
+  {
+   "id": "mot-0184",
+   "tone": "patience",
+   "text": "Don't overload yourself, but don't neglect yourself either."
+  },
+  {
+   "id": "mot-0185",
+   "tone": "encourage",
+   "text": "I'm with you. Keep going even if slowly."
+  },
+  {
+   "id": "mot-0186",
+   "tone": "patience",
+   "text": "The road to your goal isn't always straight, but it arrives."
+  },
+  {
+   "id": "mot-0187",
+   "tone": "small",
+   "text": "Start from where you are right now."
+  },
+  {
+   "id": "mot-0188",
+   "tone": "study",
+   "text": "Final review turns information into skill."
+  },
+  {
+   "id": "mot-0189",
+   "tone": "gratitude",
+   "text": "Don't forget to thank those who helped you and to help those after you."
+  },
+  {
+   "id": "mot-0190",
+   "tone": "gratitude",
+   "text": "The knowledge you use to help others stays with you."
+  },
+  {
+   "id": "mot-0191",
+   "tone": "hope",
+   "text": "If the road feels long, it means you're walking it."
+  },
+  {
+   "id": "mot-0192",
+   "tone": "tawakkul",
+   "text": "In the end, everything is counted by sincerity of intention."
+  },
+  {
+   "id": "mot-0193",
+   "tone": "tawakkul",
+   "text": "Study with a calm heart; Allah won't waste your effort."
+  },
+  {
+   "id": "mot-0194",
+   "tone": "confidence",
+   "text": "You're on the right path just by trying."
+  },
+  {
+   "id": "mot-0195",
+   "tone": "small",
+   "text": "Focus on one step and the rest will follow."
+  },
+  {
+   "id": "mot-0196",
+   "tone": "humor",
+   "text": "Sometimes rest is the best study, but only for a set time."
+  },
+  {
+   "id": "mot-0197",
+   "tone": "hope",
+   "text": "Remember: tomorrow you'll thank yourself for today."
+  },
+  {
+   "id": "mot-0198",
+   "tone": "procrastination",
+   "text": "Don't say \"when will I finish?\" Say \"I'll begin now.\""
+  },
+  {
+   "id": "mot-0199",
+   "tone": "hope",
+   "text": "There's success waiting for you on the other side of the effort."
+  },
+  {
+   "id": "mot-0200",
+   "tone": "discipline",
+   "text": "Make studying a habit like drinking water."
+  },
+  {
+   "id": "mot-0201",
+   "tone": "patience",
+   "text": "Those who are patient come out of hardship stronger."
+  },
+  {
+   "id": "mot-0202",
+   "tone": "hope",
+   "text": "Keep going; the stars come out after the dark."
+  }
+ ]
+}

@@ -1,0 +1,1411 @@
+{
+ "meta": {
+  "generatedBy": "tools/build_content.py",
+  "sources": {
+   "quran": "risan/quran-json v3.1.2 (Uthmani text)",
+   "hadith": "AhmedBaset/hadith-json (Bukhari, Muslim)"
+  },
+  "note": "Arabic text extracted from digital editions; English is an original paraphrase of meaning, not an official translation. All items need human review. Scholar quotations (Imams, Ibn Taymiyyah, Ibn al-Qayyim) are intentionally excluded because none could be verified against a primary source in this build."
+ },
+ "items": [
+  {
+   "id": "isl-0006",
+   "type": "quran",
+   "category": "prayer",
+   "tags": [
+    "reminder"
+   ],
+   "text": "حَٰفِظُواْ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلۡوُسۡطَىٰ وَقُومُواْ لِلَّهِ قَٰنِتِينَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة البقرة، الآية 238",
+    "surah": 2,
+    "ayah": "238"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0007",
+   "type": "quran",
+   "category": "prayer",
+   "tags": [
+    "time"
+   ],
+   "text": "فَإِذَا قَضَيۡتُمُ ٱلصَّلَوٰةَ فَٱذۡكُرُواْ ٱللَّهَ قِيَٰمٗا وَقُعُودٗا وَعَلَىٰ جُنُوبِكُمۡۚ فَإِذَا ٱطۡمَأۡنَنتُمۡ فَأَقِيمُواْ ٱلصَّلَوٰةَۚ إِنَّ ٱلصَّلَوٰةَ كَانَتۡ عَلَى ٱلۡمُؤۡمِنِينَ كِتَٰبٗا مَّوۡقُوتٗا",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة النساء، الآية 103",
+    "surah": 4,
+    "ayah": "103"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0008",
+   "type": "quran",
+   "category": "prayer",
+   "tags": [
+    "reminder"
+   ],
+   "text": "ٱتۡلُ مَآ أُوحِيَ إِلَيۡكَ مِنَ ٱلۡكِتَٰبِ وَأَقِمِ ٱلصَّلَوٰةَۖ إِنَّ ٱلصَّلَوٰةَ تَنۡهَىٰ عَنِ ٱلۡفَحۡشَآءِ وَٱلۡمُنكَرِۗ وَلَذِكۡرُ ٱللَّهِ أَكۡبَرُۗ وَٱللَّهُ يَعۡلَمُ مَا تَصۡنَعُونَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة العنكبوت، الآية 45",
+    "surah": 29,
+    "ayah": "45"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0009",
+   "type": "quran",
+   "category": "prayer",
+   "tags": [
+    "reminder"
+   ],
+   "text": "إِنَّنِيٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدۡنِي وَأَقِمِ ٱلصَّلَوٰةَ لِذِكۡرِيٓ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة طه، الآية 14",
+    "surah": 20,
+    "ayah": "14"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0010",
+   "type": "quran",
+   "category": "prayer",
+   "tags": [
+    "work"
+   ],
+   "text": "رِجَالٞ لَّا تُلۡهِيهِمۡ تِجَٰرَةٞ وَلَا بَيۡعٌ عَن ذِكۡرِ ٱللَّهِ وَإِقَامِ ٱلصَّلَوٰةِ وَإِيتَآءِ ٱلزَّكَوٰةِ يَخَافُونَ يَوۡمٗا تَتَقَلَّبُ فِيهِ ٱلۡقُلُوبُ وَٱلۡأَبۡصَٰرُ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة النور، الآية 37",
+    "surah": 24,
+    "ayah": "37"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0011",
+   "type": "quran",
+   "category": "patience",
+   "tags": [
+    "prayer"
+   ],
+   "text": "وَٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلۡخَٰشِعِينَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة البقرة، الآية 45",
+    "surah": 2,
+    "ayah": "45"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0012",
+   "type": "quran",
+   "category": "prayer",
+   "tags": [
+    "reminder"
+   ],
+   "text": "وَأَقِمِ ٱلصَّلَوٰةَ طَرَفَيِ ٱلنَّهَارِ وَزُلَفٗا مِّنَ ٱلَّيۡلِۚ إِنَّ ٱلۡحَسَنَٰتِ يُذۡهِبۡنَ ٱلسَّيِّـَٔاتِۚ ذَٰلِكَ ذِكۡرَىٰ لِلذَّـٰكِرِينَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة هود، الآية 114",
+    "surah": 11,
+    "ayah": "114"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0013",
+   "type": "quran",
+   "category": "knowledge",
+   "tags": [
+    "learning"
+   ],
+   "text": "ٱقۡرَأۡ بِٱسۡمِ رَبِّكَ ٱلَّذِي خَلَقَ خَلَقَ ٱلۡإِنسَٰنَ مِنۡ عَلَقٍ ٱقۡرَأۡ وَرَبُّكَ ٱلۡأَكۡرَمُ ٱلَّذِي عَلَّمَ بِٱلۡقَلَمِ عَلَّمَ ٱلۡإِنسَٰنَ مَا لَمۡ يَعۡلَمۡ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة العلق، الآيات 1–5",
+    "surah": 96,
+    "ayah": "1–5"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0014",
+   "type": "quran",
+   "category": "knowledge",
+   "tags": [
+    "learning"
+   ],
+   "text": "أَمَّنۡ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيۡلِ سَاجِدٗا وَقَآئِمٗا يَحۡذَرُ ٱلۡأٓخِرَةَ وَيَرۡجُواْ رَحۡمَةَ رَبِّهِۦۗ قُلۡ هَلۡ يَسۡتَوِي ٱلَّذِينَ يَعۡلَمُونَ وَٱلَّذِينَ لَا يَعۡلَمُونَۗ إِنَّمَا يَتَذَكَّرُ أُوْلُواْ ٱلۡأَلۡبَٰبِ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الزمر، الآية 9",
+    "surah": 39,
+    "ayah": "9"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0015",
+   "type": "quran",
+   "category": "knowledge",
+   "tags": [
+    "learning"
+   ],
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِذَا قِيلَ لَكُمۡ تَفَسَّحُواْ فِي ٱلۡمَجَٰلِسِ فَٱفۡسَحُواْ يَفۡسَحِ ٱللَّهُ لَكُمۡۖ وَإِذَا قِيلَ ٱنشُزُواْ فَٱنشُزُواْ يَرۡفَعِ ٱللَّهُ ٱلَّذِينَ ءَامَنُواْ مِنكُمۡ وَٱلَّذِينَ أُوتُواْ ٱلۡعِلۡمَ دَرَجَٰتٖۚ وَٱللَّهُ بِمَا تَعۡمَلُونَ خَبِيرٞ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة المجادلة، الآية 11",
+    "surah": 58,
+    "ayah": "11"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0016",
+   "type": "quran",
+   "category": "knowledge",
+   "tags": [
+    "learning"
+   ],
+   "text": "فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمٗا",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة طه، الآية 114",
+    "surah": 20,
+    "ayah": "114"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0017",
+   "type": "quran",
+   "category": "knowledge",
+   "tags": [
+    "taqwa"
+   ],
+   "text": "وَمِنَ ٱلنَّاسِ وَٱلدَّوَآبِّ وَٱلۡأَنۡعَٰمِ مُخۡتَلِفٌ أَلۡوَٰنُهُۥ كَذَٰلِكَۗ إِنَّمَا يَخۡشَى ٱللَّهَ مِنۡ عِبَادِهِ ٱلۡعُلَمَـٰٓؤُاْۗ إِنَّ ٱللَّهَ عَزِيزٌ غَفُورٌ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة فاطر، الآية 28",
+    "surah": 35,
+    "ayah": "28"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0018",
+   "type": "quran",
+   "category": "knowledge",
+   "tags": [
+    "wisdom"
+   ],
+   "text": "يُؤۡتِي ٱلۡحِكۡمَةَ مَن يَشَآءُۚ وَمَن يُؤۡتَ ٱلۡحِكۡمَةَ فَقَدۡ أُوتِيَ خَيۡرٗا كَثِيرٗاۗ وَمَا يَذَّكَّرُ إِلَّآ أُوْلُواْ ٱلۡأَلۡبَٰبِ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة البقرة، الآية 269",
+    "surah": 2,
+    "ayah": "269"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0019",
+   "type": "quran",
+   "category": "honesty",
+   "tags": [
+    "reminder"
+   ],
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَكُونُواْ مَعَ ٱلصَّـٰدِقِينَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة التوبة، الآية 119",
+    "surah": 9,
+    "ayah": "119"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0020",
+   "type": "quran",
+   "category": "honesty",
+   "tags": [
+    "speech"
+   ],
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَقُولُواْ قَوۡلٗا سَدِيدٗا",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الأحزاب، الآية 70",
+    "surah": 33,
+    "ayah": "70"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0021",
+   "type": "quran",
+   "category": "honesty",
+   "tags": [
+    "cheating"
+   ],
+   "text": "وَيۡلٞ لِّلۡمُطَفِّفِينَ ٱلَّذِينَ إِذَا ٱكۡتَالُواْ عَلَى ٱلنَّاسِ يَسۡتَوۡفُونَ وَإِذَا كَالُوهُمۡ أَو وَّزَنُوهُمۡ يُخۡسِرُونَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة المطففين، الآيات 1–3",
+    "surah": 83,
+    "ayah": "1–3"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0022",
+   "type": "quran",
+   "category": "taqwa",
+   "tags": [
+    "accountability"
+   ],
+   "text": "فَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٍ خَيۡرٗا يَرَهُۥ وَمَن يَعۡمَلۡ مِثۡقَالَ ذَرَّةٖ شَرّٗا يَرَهُۥ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الزلزلة، الآيات 7–8",
+    "surah": 99,
+    "ayah": "7–8"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0023",
+   "type": "quran",
+   "category": "taqwa",
+   "tags": [
+    "tawakkul"
+   ],
+   "text": "فَإِذَا بَلَغۡنَ أَجَلَهُنَّ فَأَمۡسِكُوهُنَّ بِمَعۡرُوفٍ أَوۡ فَارِقُوهُنَّ بِمَعۡرُوفٖ وَأَشۡهِدُواْ ذَوَيۡ عَدۡلٖ مِّنكُمۡ وَأَقِيمُواْ ٱلشَّهَٰدَةَ لِلَّهِۚ ذَٰلِكُمۡ يُوعَظُ بِهِۦ مَن كَانَ يُؤۡمِنُ بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ وَمَن يَتَّقِ ٱللَّهَ يَجۡعَل لَّهُۥ مَخۡرَجٗا وَيَرۡزُقۡهُ مِنۡ حَيۡثُ لَا يَحۡتَسِبُۚ وَمَن يَتَوَكَّلۡ عَلَى ٱللَّهِ فَهُوَ حَسۡبُهُۥٓۚ إِنَّ ٱللَّهَ بَٰلِغُ أَمۡرِهِۦۚ قَدۡ جَعَلَ ٱللَّهُ لِكُلِّ شَيۡءٖ قَدۡرٗا",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الطلاق، الآيات 2–3",
+    "surah": 65,
+    "ayah": "2–3"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0024",
+   "type": "quran",
+   "category": "taqwa",
+   "tags": [
+    "accountability"
+   ],
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَلۡتَنظُرۡ نَفۡسٞ مَّا قَدَّمَتۡ لِغَدٖۖ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ خَبِيرُۢ بِمَا تَعۡمَلُونَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الحشر، الآية 18",
+    "surah": 59,
+    "ayah": "18"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0025",
+   "type": "quran",
+   "category": "manners",
+   "tags": [
+    "humility"
+   ],
+   "text": "يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقۡنَٰكُم مِّن ذَكَرٖ وَأُنثَىٰ وَجَعَلۡنَٰكُمۡ شُعُوبٗا وَقَبَآئِلَ لِتَعَارَفُوٓاْۚ إِنَّ أَكۡرَمَكُمۡ عِندَ ٱللَّهِ أَتۡقَىٰكُمۡۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٞ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الحجرات، الآية 13",
+    "surah": 49,
+    "ayah": "13"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0026",
+   "type": "quran",
+   "category": "parents",
+   "tags": [
+    "reminder"
+   ],
+   "text": "۞وَقَضَىٰ رَبُّكَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ إِمَّا يَبۡلُغَنَّ عِندَكَ ٱلۡكِبَرَ أَحَدُهُمَآ أَوۡ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفّٖ وَلَا تَنۡهَرۡهُمَا وَقُل لَّهُمَا قَوۡلٗا كَرِيمٗا",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الإسراء، الآية 23",
+    "surah": 17,
+    "ayah": "23"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0027",
+   "type": "quran",
+   "category": "parents",
+   "tags": [
+    "reminder"
+   ],
+   "text": "وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ وَقُل رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الإسراء، الآية 24",
+    "surah": 17,
+    "ayah": "24"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0028",
+   "type": "quran",
+   "category": "parents",
+   "tags": [
+    "gratitude"
+   ],
+   "text": "وَوَصَّيۡنَا ٱلۡإِنسَٰنَ بِوَٰلِدَيۡهِ حَمَلَتۡهُ أُمُّهُۥ وَهۡنًا عَلَىٰ وَهۡنٖ وَفِصَٰلُهُۥ فِي عَامَيۡنِ أَنِ ٱشۡكُرۡ لِي وَلِوَٰلِدَيۡكَ إِلَيَّ ٱلۡمَصِيرُ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة لقمان، الآية 14",
+    "surah": 31,
+    "ayah": "14"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0029",
+   "type": "quran",
+   "category": "time",
+   "tags": [
+    "responsibility"
+   ],
+   "text": "وَٱلۡعَصۡرِ إِنَّ ٱلۡإِنسَٰنَ لَفِي خُسۡرٍ إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة العصر، الآيات 1–3",
+    "surah": 103,
+    "ayah": "1–3"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0030",
+   "type": "quran",
+   "category": "time",
+   "tags": [
+    "effort"
+   ],
+   "text": "فَإِذَا فَرَغۡتَ فَٱنصَبۡ وَإِلَىٰ رَبِّكَ فَٱرۡغَب",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الشرح، الآيات 7–8",
+    "surah": 94,
+    "ayah": "7–8"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0031",
+   "type": "quran",
+   "category": "time",
+   "tags": [
+    "effort"
+   ],
+   "text": "وَأَن لَّيۡسَ لِلۡإِنسَٰنِ إِلَّا مَا سَعَىٰ وَأَنَّ سَعۡيَهُۥ سَوۡفَ يُرَىٰ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة النجم، الآيات 39–40",
+    "surah": 53,
+    "ayah": "39–40"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0032",
+   "type": "quran",
+   "category": "time",
+   "tags": [
+    "effort"
+   ],
+   "text": "وَقُلِ ٱعۡمَلُواْ فَسَيَرَى ٱللَّهُ عَمَلَكُمۡ وَرَسُولُهُۥ وَٱلۡمُؤۡمِنُونَۖ وَسَتُرَدُّونَ إِلَىٰ عَٰلِمِ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ فَيُنَبِّئُكُم بِمَا كُنتُمۡ تَعۡمَلُونَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة التوبة، الآية 105",
+    "surah": 9,
+    "ayah": "105"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0033",
+   "type": "quran",
+   "category": "patience",
+   "tags": [
+    "mercy"
+   ],
+   "text": "لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة البقرة، الآية 286",
+    "surah": 2,
+    "ayah": "286"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0034",
+   "type": "quran",
+   "category": "patience",
+   "tags": [
+    "reminder"
+   ],
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱسۡتَعِينُواْ بِٱلصَّبۡرِ وَٱلصَّلَوٰةِۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة البقرة، الآية 153",
+    "surah": 2,
+    "ayah": "153"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0035",
+   "type": "quran",
+   "category": "patience",
+   "tags": [
+    "trials"
+   ],
+   "text": "وَلَنَبۡلُوَنَّكُم بِشَيۡءٖ مِّنَ ٱلۡخَوۡفِ وَٱلۡجُوعِ وَنَقۡصٖ مِّنَ ٱلۡأَمۡوَٰلِ وَٱلۡأَنفُسِ وَٱلثَّمَرَٰتِۗ وَبَشِّرِ ٱلصَّـٰبِرِينَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة البقرة، الآية 155",
+    "surah": 2,
+    "ayah": "155"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0036",
+   "type": "quran",
+   "category": "patience",
+   "tags": [
+    "reward"
+   ],
+   "text": "قُلۡ يَٰعِبَادِ ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ رَبَّكُمۡۚ لِلَّذِينَ أَحۡسَنُواْ فِي هَٰذِهِ ٱلدُّنۡيَا حَسَنَةٞۗ وَأَرۡضُ ٱللَّهِ وَٰسِعَةٌۗ إِنَّمَا يُوَفَّى ٱلصَّـٰبِرُونَ أَجۡرَهُم بِغَيۡرِ حِسَابٖ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الزمر، الآية 10",
+    "surah": 39,
+    "ayah": "10"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0037",
+   "type": "quran",
+   "category": "patience",
+   "tags": [
+    "hope"
+   ],
+   "text": "فَإِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرًا إِنَّ مَعَ ٱلۡعُسۡرِ يُسۡرٗا",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الشرح، الآيات 5–6",
+    "surah": 94,
+    "ayah": "5–6"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0038",
+   "type": "quran",
+   "category": "patience",
+   "tags": [
+    "hope"
+   ],
+   "text": "وَلَا تَهِنُواْ وَلَا تَحۡزَنُواْ وَأَنتُمُ ٱلۡأَعۡلَوۡنَ إِن كُنتُم مُّؤۡمِنِينَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة آل عمران، الآية 139",
+    "surah": 3,
+    "ayah": "139"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0039",
+   "type": "quran",
+   "category": "patience",
+   "tags": [
+    "reward"
+   ],
+   "text": "وَٱصۡبِرۡ فَإِنَّ ٱللَّهَ لَا يُضِيعُ أَجۡرَ ٱلۡمُحۡسِنِينَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة هود، الآية 115",
+    "surah": 11,
+    "ayah": "115"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0040",
+   "type": "quran",
+   "category": "patience",
+   "tags": [
+    "hope"
+   ],
+   "text": "يَٰبَنِيَّ ٱذۡهَبُواْ فَتَحَسَّسُواْ مِن يُوسُفَ وَأَخِيهِ وَلَا تَاْيۡـَٔسُواْ مِن رَّوۡحِ ٱللَّهِۖ إِنَّهُۥ لَا يَاْيۡـَٔسُ مِن رَّوۡحِ ٱللَّهِ إِلَّا ٱلۡقَوۡمُ ٱلۡكَٰفِرُونَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة يوسف، الآية 87",
+    "surah": 12,
+    "ayah": "87"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0041",
+   "type": "quran",
+   "category": "patience",
+   "tags": [
+    "hope"
+   ],
+   "text": "۞قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الزمر، الآية 53",
+    "surah": 39,
+    "ayah": "53"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0042",
+   "type": "quran",
+   "category": "patience",
+   "tags": [
+    "perseverance"
+   ],
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱصۡبِرُواْ وَصَابِرُواْ وَرَابِطُواْ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمۡ تُفۡلِحُونَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة آل عمران، الآية 200",
+    "surah": 3,
+    "ayah": "200"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0043",
+   "type": "quran",
+   "category": "sincerity",
+   "tags": [
+    "intention"
+   ],
+   "text": "وَمَآ أُمِرُوٓاْ إِلَّا لِيَعۡبُدُواْ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُواْ ٱلصَّلَوٰةَ وَيُؤۡتُواْ ٱلزَّكَوٰةَۚ وَذَٰلِكَ دِينُ ٱلۡقَيِّمَةِ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة البينة، الآية 5",
+    "surah": 98,
+    "ayah": "5"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0044",
+   "type": "quran",
+   "category": "sincerity",
+   "tags": [
+    "intention"
+   ],
+   "text": "قُلۡ إِنَّ صَلَاتِي وَنُسُكِي وَمَحۡيَايَ وَمَمَاتِي لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الأنعام، الآية 162",
+    "surah": 6,
+    "ayah": "162"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0045",
+   "type": "quran",
+   "category": "tawakkul",
+   "tags": [
+    "planning"
+   ],
+   "text": "فَبِمَا رَحۡمَةٖ مِّنَ ٱللَّهِ لِنتَ لَهُمۡۖ وَلَوۡ كُنتَ فَظًّا غَلِيظَ ٱلۡقَلۡبِ لَٱنفَضُّواْ مِنۡ حَوۡلِكَۖ فَٱعۡفُ عَنۡهُمۡ وَٱسۡتَغۡفِرۡ لَهُمۡ وَشَاوِرۡهُمۡ فِي ٱلۡأَمۡرِۖ فَإِذَا عَزَمۡتَ فَتَوَكَّلۡ عَلَى ٱللَّهِۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلۡمُتَوَكِّلِينَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة آل عمران، الآية 159",
+    "surah": 3,
+    "ayah": "159"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0046",
+   "type": "quran",
+   "category": "tawakkul",
+   "tags": [
+    "reliance"
+   ],
+   "text": "ٱلَّذِينَ قَالَ لَهُمُ ٱلنَّاسُ إِنَّ ٱلنَّاسَ قَدۡ جَمَعُواْ لَكُمۡ فَٱخۡشَوۡهُمۡ فَزَادَهُمۡ إِيمَٰنٗا وَقَالُواْ حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة آل عمران، الآية 173",
+    "surah": 3,
+    "ayah": "173"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0047",
+   "type": "quran",
+   "category": "manners",
+   "tags": [
+    "kindness"
+   ],
+   "text": "وَلَا تَسۡتَوِي ٱلۡحَسَنَةُ وَلَا ٱلسَّيِّئَةُۚ ٱدۡفَعۡ بِٱلَّتِي هِيَ أَحۡسَنُ فَإِذَا ٱلَّذِي بَيۡنَكَ وَبَيۡنَهُۥ عَدَٰوَةٞ كَأَنَّهُۥ وَلِيٌّ حَمِيمٞ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة فصلت، الآية 34",
+    "surah": 41,
+    "ayah": "34"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0048",
+   "type": "quran",
+   "category": "manners",
+   "tags": [
+    "speech"
+   ],
+   "text": "وَقُل لِّعِبَادِي يَقُولُواْ ٱلَّتِي هِيَ أَحۡسَنُۚ إِنَّ ٱلشَّيۡطَٰنَ يَنزَغُ بَيۡنَهُمۡۚ إِنَّ ٱلشَّيۡطَٰنَ كَانَ لِلۡإِنسَٰنِ عَدُوّٗا مُّبِينٗا",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الإسراء، الآية 53",
+    "surah": 17,
+    "ayah": "53"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0049",
+   "type": "quran",
+   "category": "honesty",
+   "tags": [
+    "verify"
+   ],
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِن جَآءَكُمۡ فَاسِقُۢ بِنَبَإٖ فَتَبَيَّنُوٓاْ أَن تُصِيبُواْ قَوۡمَۢا بِجَهَٰلَةٖ فَتُصۡبِحُواْ عَلَىٰ مَا فَعَلۡتُمۡ نَٰدِمِينَ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الحجرات، الآية 6",
+    "surah": 49,
+    "ayah": "6"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0050",
+   "type": "quran",
+   "category": "quran",
+   "tags": [
+    "reading"
+   ],
+   "text": "أَوۡ زِدۡ عَلَيۡهِ وَرَتِّلِ ٱلۡقُرۡءَانَ تَرۡتِيلًا",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة المزمل، الآية 4",
+    "surah": 73,
+    "ayah": "4"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0051",
+   "type": "quran",
+   "category": "gratitude",
+   "tags": [
+    "reminder"
+   ],
+   "text": "وَإِذۡ تَأَذَّنَ رَبُّكُمۡ لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡۖ وَلَئِن كَفَرۡتُمۡ إِنَّ عَذَابِي لَشَدِيدٞ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة ابراهيم، الآية 7",
+    "surah": 14,
+    "ayah": "7"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0052",
+   "type": "quran",
+   "category": "gratitude",
+   "tags": [
+    "calm"
+   ],
+   "text": "ٱلَّذِينَ ءَامَنُواْ وَتَطۡمَئِنُّ قُلُوبُهُم بِذِكۡرِ ٱللَّهِۗ أَلَا بِذِكۡرِ ٱللَّهِ تَطۡمَئِنُّ ٱلۡقُلُوبُ",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الرعد، الآية 28",
+    "surah": 13,
+    "ayah": "28"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0053",
+   "type": "quran",
+   "category": "quran",
+   "tags": [
+    "guidance"
+   ],
+   "text": "إِنَّ هَٰذَا ٱلۡقُرۡءَانَ يَهۡدِي لِلَّتِي هِيَ أَقۡوَمُ وَيُبَشِّرُ ٱلۡمُؤۡمِنِينَ ٱلَّذِينَ يَعۡمَلُونَ ٱلصَّـٰلِحَٰتِ أَنَّ لَهُمۡ أَجۡرٗا كَبِيرٗا",
+   "source": {
+    "work": "القرآن الكريم",
+    "ref": "سورة الإسراء، الآية 9",
+    "surah": 17,
+    "ayah": "9"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true
+  },
+  {
+   "id": "isl-0054",
+   "type": "hadith",
+   "category": "prayer",
+   "tags": [
+    "congregation"
+   ],
+   "text": "صَلاَةُ الْجَمَاعَةِ تَفْضُلُ صَلاَةَ الْفَذِّ بِسَبْعٍ وَعِشْرِينَ دَرَجَة",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب الأذان، رقم 630 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0055",
+   "type": "hadith",
+   "category": "prayer",
+   "tags": [
+    "mosque"
+   ],
+   "text": "مَنْ غَدَا إِلَى الْمَسْجِدِ أَوْ رَاحَ أَعَدَّ اللَّهُ لَهُ فِي الْجَنَّةِ نُزُلاً كُلَّمَا غَدَا أَوْ رَاح",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب الْمَسَاجِدِ وَمَوَاضِعِ الصَّلاَةِ، رقم 1419 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0056",
+   "type": "hadith",
+   "category": "prayer",
+   "tags": [
+    "voluntary"
+   ],
+   "text": "أَفْضَلَ الصَّلاَةِ صَلاَةُ الْمَرْءِ فِي بَيْتِهِ إِلاَّ الْمَكْتُوبَة",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب الأذان، رقم 713 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0057",
+   "type": "hadith",
+   "category": "prayer",
+   "tags": [
+    "time",
+    "parents"
+   ],
+   "text": "أَىُّ الْعَمَلِ أَحَبُّ إِلَى اللَّهِ قَالَ الصَّلاَةُ عَلَى وَقْتِهَا قَالَ ثُمَّ أَىُّ قَالَ ثُمَّ بِرُّ الْوَالِدَيْنِ قَالَ ثُمَّ أَىُّ قَالَ الْجِهَادُ فِي سَبِيلِ اللَّه",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب مواقيت الصلاة، رقم 517 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0058",
+   "type": "hadith",
+   "category": "prayer",
+   "tags": [
+    "reminder"
+   ],
+   "text": "أَرَأَيْتُمْ لَوْ أَنَّ نَهَرًا بِبَابِ أَحَدِكُمْ، يَغْتَسِلُ فِيهِ كُلَّ يَوْمٍ خَمْسًا، مَا تَقُولُ ذَلِكَ يُبْقِي مِنْ دَرَنِهِ قَالُوا لاَ يُبْقِي مِنْ دَرَنِهِ شَيْئًا قَالَ فَذَلِكَ مِثْلُ الصَّلَوَاتِ الْخَمْسِ، يَمْحُو اللَّهُ بِهَا الْخَطَايَا",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب مواقيت الصلاة، رقم 518 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0059",
+   "type": "hadith",
+   "category": "prayer",
+   "tags": [
+    "congregation",
+    "time"
+   ],
+   "text": "لَوْ يَعْلَمُ النَّاسُ مَا فِي النِّدَاءِ وَالصَّفِّ الأَوَّلِ، ثُمَّ لَمْ يَجِدُوا إِلاَّ أَنْ يَسْتَهِمُوا عَلَيْهِ لاَسْتَهَمُوا، وَلَوْ يَعْلَمُونَ مَا فِي التَّهْجِيرِ لاَسْتَبَقُوا إِلَيْهِ، وَلَوْ يَعْلَمُونَ مَا فِي الْعَتَمَةِ وَالصُّبْحِ لأَتَوْهُمَا وَلَوْ حَبْوًا",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب الأذان، رقم 601 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0060",
+   "type": "hadith",
+   "category": "prayer",
+   "tags": [
+    "fajr",
+    "asr"
+   ],
+   "text": "مَنْ صَلَّى الْبَرْدَيْنِ دَخَلَ الْجَنَّة",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب مواقيت الصلاة، رقم 561 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0061",
+   "type": "hadith",
+   "category": "prayer",
+   "tags": [
+    "asr"
+   ],
+   "text": "الَّذِي تَفُوتُهُ صَلاَةُ الْعَصْرِ كَأَنَّمَا وُتِرَ أَهْلَهُ وَمَالَه",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب مواقيت الصلاة، رقم 540 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0062",
+   "type": "hadith",
+   "category": "prayer",
+   "tags": [
+    "fajr"
+   ],
+   "text": "مَنْ صَلَّى الصُّبْحَ فَهُوَ فِي ذِمَّةِ اللَّه",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب الْمَسَاجِدِ وَمَوَاضِعِ الصَّلاَةِ، رقم 1388 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0063",
+   "type": "hadith",
+   "category": "prayer",
+   "tags": [
+    "isha",
+    "congregation"
+   ],
+   "text": "مَنْ صَلَّى الْعِشَاءَ فِي جَمَاعَةٍ فَكَأَنَّمَا قَامَ نِصْفَ اللَّيْل",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب الْمَسَاجِدِ وَمَوَاضِعِ الصَّلاَةِ، رقم 1386 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0064",
+   "type": "hadith",
+   "category": "knowledge",
+   "tags": [
+    "learning"
+   ],
+   "text": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّة",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب الذكر والدعاء والتوبة والاستغفار، رقم 6687 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0065",
+   "type": "hadith",
+   "category": "knowledge",
+   "tags": [
+    "learning"
+   ],
+   "text": "مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّين",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب العلم، رقم 71 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0066",
+   "type": "hadith",
+   "category": "benefit",
+   "tags": [
+    "knowledge"
+   ],
+   "text": "إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلاَّ مِنْ ثَلاَثَةٍ إِلاَّ مِنْ صَدَقَةٍ جَارِيَةٍ أَوْ عِلْمٍ يُنْتَفَعُ بِهِ أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَه",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب الوصية، رقم 4094 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0067",
+   "type": "hadith",
+   "category": "honesty",
+   "tags": [
+    "cheating"
+   ],
+   "text": "مَنْ غَشَّنَا فَلَيْسَ مِنَّا",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب الإيمان، رقم 189 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0068",
+   "type": "hadith",
+   "category": "honesty",
+   "tags": [
+    "truth"
+   ],
+   "text": "عَلَيْكُمْ بِالصِّدْقِ فَإِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ وَمَا يَزَالُ الرَّجُلُ يَصْدُقُ وَيَتَحَرَّى الصِّدْقَ حَتَّى يُكْتَبَ عِنْدَ اللَّهِ صِدِّيقًا وَإِيَّاكُمْ وَالْكَذِبَ فَإِنَّ الْكَذِبَ يَهْدِي إِلَى الْفُجُورِ وَإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ وَمَا يَزَالُ الرَّجُلُ يَكْذِبُ وَيَتَحَرَّى الْكَذِبَ حَتَّى يُكْتَبَ عِنْدَ اللَّهِ كَذَّابًا",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب البر والصلة والآداب، رقم 6476 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0069",
+   "type": "hadith",
+   "category": "honesty",
+   "tags": [
+    "trust"
+   ],
+   "text": "آيَةُ الْمُنَافِقِ ثَلاَثٌ إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَان",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب الإيمان، رقم 33 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0070",
+   "type": "hadith",
+   "category": "time",
+   "tags": [
+    "responsibility"
+   ],
+   "text": "كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْئُولٌ عَنْ رَعِيَّتِه",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب الجمعة، رقم 872 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0071",
+   "type": "hadith",
+   "category": "parents",
+   "tags": [
+    "mother"
+   ],
+   "text": "مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي قَالَ أُمُّكَ قَالَ ثُمَّ مَنْ قَالَ ثُمَّ أُمُّكَ قَالَ ثُمَّ مَنْ قَالَ ثُمَّ أُمُّكَ قَالَ ثُمَّ مَنْ قَالَ ثُمَّ أَبُوك",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب البر والصلة والآداب، رقم 6341 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0072",
+   "type": "hadith",
+   "category": "time",
+   "tags": [
+    "health",
+    "free-time"
+   ],
+   "text": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ، الصِّحَّةُ وَالْفَرَاغ",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب الرقاق، رقم 6173 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0073",
+   "type": "hadith",
+   "category": "time",
+   "tags": [
+    "effort",
+    "tawakkul"
+   ],
+   "text": "الْمُؤْمِنُ الْقَوِيُّ خَيْرٌ وَأَحَبُّ إِلَى اللَّهِ مِنَ الْمُؤْمِنِ الضَّعِيفِ وَفِي كُلٍّ خَيْرٌ احْرِصْ عَلَى مَا يَنْفَعُكَ وَاسْتَعِنْ بِاللَّهِ وَلاَ تَعْجِز",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب القدر، رقم 6609 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0074",
+   "type": "hadith",
+   "category": "time",
+   "tags": [
+    "consistency"
+   ],
+   "text": "أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ تَعَالَى أَدْوَمُهَا وَإِنْ قَل",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب صلاة المسافرين وقصرها، رقم 1722 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0075",
+   "type": "hadith",
+   "category": "patience",
+   "tags": [
+    "trials"
+   ],
+   "text": "مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ وَلاَ وَصَبٍ وَلاَ هَمٍّ وَلاَ حُزْنٍ وَلاَ أَذًى وَلاَ غَمٍّ حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلاَّ كَفَّرَ اللَّهُ بِهَا مِنْ خَطَايَاه",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب المرضى، رقم 5428 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0076",
+   "type": "hadith",
+   "category": "patience",
+   "tags": [
+    "perseverance"
+   ],
+   "text": "وَمَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللَّهُ، وَمَا أُعْطِيَ أَحَدٌ عَطَاءً خَيْرًا وَأَوْسَعَ مِنَ الصَّبْر",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب الزكاة، رقم 1419 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0077",
+   "type": "hadith",
+   "category": "patience",
+   "tags": [
+    "gratitude"
+   ],
+   "text": "عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَه",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب الزهد والرقائق، رقم 7314 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0078",
+   "type": "hadith",
+   "category": "sincerity",
+   "tags": [
+    "intention"
+   ],
+   "text": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب بدء الوحى، رقم 1 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0079",
+   "type": "hadith",
+   "category": "sincerity",
+   "tags": [
+    "heart"
+   ],
+   "text": "إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُم",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب البر والصلة والآداب، رقم 6382 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0080",
+   "type": "hadith",
+   "category": "manners",
+   "tags": [
+    "anger"
+   ],
+   "text": "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَب",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب الأدب، رقم 5882 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0081",
+   "type": "hadith",
+   "category": "manners",
+   "tags": [
+    "speech"
+   ],
+   "text": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُت",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب الأدب، رقم 5790 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0082",
+   "type": "hadith",
+   "category": "manners",
+   "tags": [
+    "character"
+   ],
+   "text": "إِنَّ مِنْ أَحَبِّكُمْ إِلَىَّ أَحْسَنَكُمْ أَخْلاَقًا",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب فضائل أصحاب النبى صلى الله عليه وسلم، رقم 3597 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0083",
+   "type": "hadith",
+   "category": "manners",
+   "tags": [
+    "harm"
+   ],
+   "text": "الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِه",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب الإيمان، رقم 10 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0084",
+   "type": "hadith",
+   "category": "manners",
+   "tags": [
+    "anger"
+   ],
+   "text": "أَوْصِنِي قَالَ لاَ تَغْضَب",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب الأدب، رقم 5884 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0085",
+   "type": "hadith",
+   "category": "quran",
+   "tags": [
+    "learning"
+   ],
+   "text": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَه",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب فضائل القرآن، رقم 4820 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0086",
+   "type": "hadith",
+   "category": "quran",
+   "tags": [
+    "reading",
+    "effort"
+   ],
+   "text": "الْمَاهِرُ بِالْقُرْآنِ مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ وَالَّذِي يَقْرَأُ الْقُرْآنَ وَيَتَتَعْتَعُ فِيهِ وَهُوَ عَلَيْهِ شَاقٌّ لَهُ أَجْرَان",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب صلاة المسافرين وقصرها، رقم 1754 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0087",
+   "type": "hadith",
+   "category": "quran",
+   "tags": [
+    "reading"
+   ],
+   "text": "اقْرَءُوا الْقُرْآنَ فَإِنَّهُ يَأْتِي يَوْمَ الْقِيَامَةِ شَفِيعًا لأَصْحَابِه",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب صلاة المسافرين وقصرها، رقم 1766 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0088",
+   "type": "hadith",
+   "category": "fasting",
+   "tags": [
+    "white-days"
+   ],
+   "text": "أَوْصَانِي خَلِيلِي صلى الله عليه وسلم بِثَلاَثٍ صِيَامِ ثَلاَثَةِ أَيَّامٍ مِنْ كُلِّ شَهْرٍ، وَرَكْعَتَىِ الضُّحَى، وَأَنْ أُوتِرَ قَبْلَ أَنْ أَنَام",
+   "source": {
+    "work": "صحيح البخاري",
+    "ref": "كتاب الصوم، رقم 1910 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  },
+  {
+   "id": "isl-0089",
+   "type": "hadith",
+   "category": "fasting",
+   "tags": [
+    "monday"
+   ],
+   "text": "ذَاكَ يَوْمٌ وُلِدْتُ فِيهِ وَيَوْمٌ بُعِثْتُ أَوْ أُنْزِلَ عَلَىَّ فِيه",
+   "source": {
+    "work": "صحيح مسلم",
+    "ref": "كتاب الصيام، رقم 2631 (ترقيم النسخة الرقمية)"
+   },
+   "verification": "source-text-matched",
+   "needsHumanReview": true,
+   "grade": "Sahih (included in Sahih al-Bukhari / Sahih Muslim)"
+  }
+ ]
+}

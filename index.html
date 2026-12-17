@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>STUDYBUD</title>
+  <meta name="theme-color" content="#F4F6FA">
+  <meta name="description" content="STUDYBUD: smart desk clock and study companion with prayer times, timers, alarms, Pomodoro and study planning.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/themes.css"><link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/layout.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/responsive.css">
+  <script>
+    // Apply saved language/theme before first paint (no flash). Values mirror the settings database.
+    try { var p = 'studybud:', L = JSON.parse(localStorage.getItem(p + 'lang') || '"ar"'), T = JSON.parse(localStorage.getItem(p + 'theme') || '"auto"'), d = document.documentElement;
+      d.lang = L; d.dir = L === 'ar' ? 'rtl' : 'ltr'; if (T !== 'auto') d.dataset.theme = T; } catch (e) {}
+  </script>
+</head>
+<body>
+  <div id="app"><div class="boot"><div class="spinner"></div><noscript>STUDYBUD needs JavaScript.</noscript></div></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

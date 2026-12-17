@@ -1,0 +1,102 @@
+{
+ "meta": {
+  "generatedBy": "tools/build_content.py",
+  "sources": {
+   "quran": "risan/quran-json v3.1.2 (Uthmani text)",
+   "hadith": "AhmedBaset/hadith-json (Bukhari, Muslim)"
+  },
+  "note": "Arabic text extracted from digital editions; English is an original paraphrase of meaning, not an official translation. All items need human review. Scholar quotations (Imams, Ibn Taymiyyah, Ibn al-Qayyim) are intentionally excluded because none could be verified against a primary source in this build."
+ },
+ "items": [
+  {
+   "id": "isl-0001",
+   "text": "Allah: there is no god but Him, the Ever-Living, the Sustainer of all existence. Neither drowsiness nor sleep overtakes Him (Ayat al-Kursi, opening).",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Baqarah 2:255"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0002",
+   "text": "The closing two verses of Surah al-Baqarah: faith in Allah, His angels, books and messengers, and that Allah does not burden a soul beyond its capacity.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Baqarah 2:285–286"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0003",
+   "text": "Surah al-Ikhlas: Say, He is Allah, One; Allah, the Absolute; He neither begets nor is begotten; and nothing is comparable to Him.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Ikhlas 112:1–4"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0004",
+   "text": "Surah al-Falaq: seeking refuge with the Lord of daybreak from the evil of what He created and from other harms.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah Al-Falaq 113:1–5"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0005",
+   "text": "Surah an-Nas: seeking refuge with the Lord of mankind from the whisperer who withdraws when Allah is remembered.",
+   "source": {
+    "work": "The Holy Quran",
+    "ref": "Surah An-Nas 114:1–6"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0090",
+   "text": "The master supplication for forgiveness (Sayyid al-Istighfar): acknowledging Allah as Lord, one's own weakness, His blessings and one's sins, and asking His forgiveness.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Invocations, no. 6069 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0091",
+   "text": "Whoever recites the last two verses of Surah al-Baqarah at night, they will suffice him.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Virtues of the Qur'an, no. 4802 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0092",
+   "text": "I seek refuge in the perfect words of Allah from the evil of what He created.",
+   "source": {
+    "work": "Sahih Muslim",
+    "ref": "The Book Pertaining to the Remembrance of Allah, Supplication, Repentance and Seeking Forgiveness, no. 6711 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0093",
+   "text": "Whoever says 'SubhanAllah wa bihamdih' one hundred times in a day, their sins are wiped away, even if like the foam of the sea.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Invocations, no. 6166 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  },
+  {
+   "id": "isl-0094",
+   "text": "Two phrases light on the tongue, heavy on the scale and beloved to the Most Merciful: SubhanAllahi wa bihamdih, SubhanAllahil-Azim.",
+   "source": {
+    "work": "Sahih al-Bukhari",
+    "ref": "Invocations, no. 6167 (digital-edition numbering)"
+   },
+   "englishIsParaphrase": true
+  }
+ ]
+}
